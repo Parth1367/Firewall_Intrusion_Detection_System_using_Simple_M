@@ -1,0 +1,7 @@
+Here is an example of what `requirements.txt` file might look like if your beginning-Python Ai ML Project requires only numpy, pandas and sklearn packages as follows - 
+```python
+numpy==1.20.3   # or another suitable version (check the official documentation for latest versions)
+pandas>=1.4    # Or any other suitable package if there's a specific one required by your project, e.g pandas >= 2 might be best to avoid conflicts with numpy 
+scikit-learn==0.25.1   # or another suitable version (check the official documentation for latest versions)   
+```    
+This file includes packages used in creating and testing machine learning models from Python's SciKit Learn library, including: NumPy to handle numerical computations; Pandas as a data manipulation tool with focus on ease of use within DataFrame structure.  Please replace the version numbers according your requirements (check official documentation for latest versions).
